@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://de6rd02lvxggr"]
+
+[ext_resource type="Script" uid="uid://js2hw1g6exe4" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="PackedScene" uid="uid://blexrest3gjme" path="res://scenes/sudoku_button.tscn" id="2_ekxnf"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="DifficultyButton" parent="VBoxContainer" instance=ExtResource("2_ekxnf")]
+unique_name_in_owner = true
+modulate = Color(0.98039216, 0.92156863, 0.84313726, 1)
+custom_minimum_size = Vector2(300, 58)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Difficulty: Expert"
+
+[node name="StartButton" parent="VBoxContainer" instance=ExtResource("2_ekxnf")]
+custom_minimum_size = Vector2(300, 58)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Start Game"
+
+[connection signal="pressed" from="VBoxContainer/DifficultyButton" to="." method="_on_difficulty_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]

@@ -1,0 +1,354 @@
+[gd_scene load_steps=3 format=3 uid="uid://2bnw0ss7o803"]
+
+[ext_resource type="Script" uid="uid://b7i48cccplxtf" path="res://scripts/game.gd" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://blexrest3gjme" path="res://scenes/sudoku_button.tscn" id="2_yqjtg"]
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uwrxv")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_right = 50
+
+[node name="HealthLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "3 ❤️"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "00:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DifLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "Easy"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SudokuContainer" type="GridContainer" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+columns = 9
+
+[node name="SudokuButton" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton2" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton3" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton4" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton5" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton6" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton7" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton8" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton9" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton10" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton11" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton12" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton13" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton14" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton15" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton16" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton17" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton18" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton19" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton20" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton21" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton22" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton23" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton24" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton25" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton26" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton27" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton28" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton29" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton30" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton31" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton32" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton33" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton34" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton35" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton36" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton37" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton38" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton39" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton40" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton41" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton42" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton43" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton44" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton45" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton46" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton47" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton48" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton49" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton50" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton51" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton52" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton53" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton54" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton55" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton56" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton57" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton58" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton59" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton60" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton61" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton62" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton63" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton64" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton65" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton66" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton67" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton68" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton69" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton70" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton71" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton72" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton73" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton74" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton75" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton76" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton77" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton78" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton79" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton80" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton81" parent="MarginContainer/VBoxContainer/SudokuContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="InputContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+alignment = 1
+
+[node name="SudokuButton1" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton2" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton3" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton4" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton5" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton6" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton7" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton8" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
+
+[node name="SudokuButton9" parent="MarginContainer/VBoxContainer/InputContainer" instance=ExtResource("2_yqjtg")]
+layout_mode = 2
